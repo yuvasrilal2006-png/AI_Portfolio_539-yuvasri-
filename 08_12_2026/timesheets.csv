@@ -1,0 +1,201 @@
+entry_id,employee,project,task,date,hours,budget_hours
+TS0001,EMP012,Customer Portal,Requirements gathering,2026-11-30,24.0,140
+TS0002,EMP012,Security Audit,Writing Python code,2026-11-30,13.0,130
+TS0003,EMP002,Reporting Dashboard,Designing user interface,2026-12-02,7.9,0
+TS0004,EMP002,Network Upgrade,Deploying application updates,2026-12-05,1.3,110
+TS0005,EMP011,Security Audit,Deploying application updates,2026-11-30,8.8,130
+TS0006,EMP008,Mobile App,Fixing reported bugs,2026-12-06,8.9,160
+TS0007,EMP005,Reporting Dashboard,Deploying application updates,2026-12-04,2.6,0
+TS0008,EMP009,Inventory System,Database updates,2026-12-06,1.4,100
+TS0009,EMP008,Data Migration,Testing application features,2026-12-02,2.0,90
+TS0010,EMP013,Reporting Dashboard,Requirements gathering,2026-12-04,4.1,0
+TS0011,EMP002,Network Upgrade,Requirements gathering,2026-12-06,1.2,110
+TS0012,EMP007,Security Audit,Preparing project documentation,2026-12-03,6.7,130
+TS0013,EMP012,Inventory System,Designing user interface,2026-12-02,6.1,100
+TS0014,EMP015,Data Migration,Testing application features,2026-11-30,3.1,90
+TS0015,EMP012,Customer Portal,Database updates,2026-12-03,5.3,140
+TS0016,EMP006,Website Redesign,Fixing reported bugs,2026-12-01,1.9,120
+TS0017,EMP012,AI Chatbot,Testing application features,2026-12-02,11.0,150
+TS0018,EMP004,Website Redesign,Writing Python code,2026-12-01,9.5,120
+TS0019,EMP009,Mobile App,Fixing reported bugs,2026-12-06,1.5,160
+TS0020,EMP002,Website Redesign,Deploying application updates,2026-12-05,6.3,120
+TS0021,EMP004,Inventory System,Requirements gathering,2026-12-02,5.8,100
+TS0022,EMP013,Customer Portal,Reviewing code changes,2026-12-05,4.1,140
+TS0023,EMP010,Payment Integration,Reviewing code changes,2026-12-02,7.8,80
+TS0024,EMP008,Customer Portal,Fixing reported bugs,2026-12-06,1.1,140
+TS0025,EMP003,Customer Portal,Team progress meeting,2026-12-06,3.4,140
+TS0026,EMP011,Security Audit,Preparing project documentation,2026-11-30,7.6,130
+TS0027,EMP010,Inventory System,Fixing reported bugs,2026-11-30,2.9,100
+TS0028,EMP004,Payment Integration,Database updates,2026-11-30,11.5,80
+TS0029,EMP014,Customer Portal,Requirements gathering,2026-12-04,3.6,140
+TS0030,EMP008,Network Upgrade,Requirements gathering,2026-12-01,6.4,110
+TS0031,EMP007,Security Audit,Preparing project documentation,2026-12-06,2.7,130
+TS0032,EMP001,Mobile App,Preparing project documentation,2026-12-03,7.3,160
+TS0033,EMP005,Reporting Dashboard,Designing user interface,2026-12-04,3.9,0
+TS0034,EMP014,Website Redesign,Reviewing code changes,2026-11-30,11.9,120
+TS0035,EMP003,Security Audit,Reviewing code changes,2026-11-30,14.6,130
+TS0036,EMP001,Website Redesign,Preparing project documentation,2026-12-02,2.1,120
+TS0037,EMP007,Reporting Dashboard,Preparing project documentation,2026-12-02,9.5,0
+TS0038,EMP012,Security Audit,Deploying application updates,2026-12-04,5.6,130
+TS0039,EMP014,AI Chatbot,Writing Python code,2026-12-02,7.6,150
+TS0040,EMP006,Inventory System,Testing application features,2026-12-02,2.4,100
+TS0041,EMP007,Reporting Dashboard,Deploying application updates,2026-12-02,6.9,0
+TS0042,EMP015,Payment Integration,Designing user interface,2026-12-04,10.3,80
+TS0043,EMP006,Customer Portal,Fixing reported bugs,2026-12-04,6.6,140
+TS0044,EMP004,Data Migration,Requirements gathering,2026-12-06,5.5,90
+TS0045,EMP002,Payment Integration,Testing application features,2026-12-04,5.4,80
+TS0046,EMP002,Website Redesign,Deploying application updates,2026-12-02,9.3,120
+TS0047,EMP011,Reporting Dashboard,Writing Python code,2026-12-03,4.9,0
+TS0048,EMP013,Security Audit,Team progress meeting,2026-12-05,7.2,130
+TS0049,EMP010,Payment Integration,Designing user interface,2026-12-03,11.2,80
+TS0050,EMP002,Website Redesign,Database updates,2026-12-03,5.2,120
+TS0051,EMP009,Customer Portal,Requirements gathering,2026-12-02,4.3,140
+TS0052,EMP004,Security Audit,Writing Python code,2026-12-06,1.1,130
+TS0053,EMP005,Network Upgrade,Testing application features,2026-12-04,10.6,110
+TS0054,EMP002,Customer Portal,Preparing project documentation,2026-12-04,1.0,140
+TS0055,EMP013,Data Migration,Team progress meeting,2026-12-04,6.0,90
+TS0056,EMP005,Website Redesign,Deploying application updates,2026-12-06,7.5,120
+TS0057,EMP007,Data Migration,Writing Python code,2026-12-02,4.5,90
+TS0058,EMP007,Payment Integration,Writing Python code,2026-12-03,3.8,80
+TS0059,EMP011,Mobile App,Deploying application updates,2026-12-06,15.4,160
+TS0060,EMP004,Inventory System,Database updates,2026-12-02,6.6,100
+TS0061,EMP015,Customer Portal,Fixing reported bugs,2026-12-06,10.0,140
+TS0062,EMP008,Payment Integration,Preparing project documentation,2026-12-05,6.9,80
+TS0063,EMP012,Network Upgrade,Reviewing code changes,2026-12-03,3.7,110
+TS0064,EMP006,Mobile App,Reviewing code changes,2026-12-06,3.3,160
+TS0065,EMP007,Customer Portal,Preparing project documentation,2026-12-06,4.1,140
+TS0066,EMP008,Customer Portal,Team progress meeting,2026-12-01,6.0,140
+TS0067,EMP014,Data Migration,Requirements gathering,2026-12-06,5.7,90
+TS0068,EMP013,Customer Portal,Requirements gathering,2026-12-02,4.9,140
+TS0069,EMP005,Reporting Dashboard,Writing Python code,2026-12-01,14.4,0
+TS0070,EMP012,Payment Integration,Writing Python code,2026-12-02,4.9,80
+TS0071,EMP014,Mobile App,Reviewing code changes,2026-12-05,1.1,160
+TS0072,EMP008,Customer Portal,Testing application features,2026-12-02,1.4,140
+TS0073,EMP010,Reporting Dashboard,Reviewing code changes,2026-12-02,1.6,0
+TS0074,EMP011,Payment Integration,Team progress meeting,2026-12-05,4.2,80
+TS0075,EMP008,Security Audit,Database updates,2026-12-04,5.3,130
+TS0076,EMP007,Network Upgrade,Reviewing code changes,2026-11-30,7.4,110
+TS0077,EMP003,Website Redesign,Writing Python code,2026-12-04,8.7,120
+TS0078,EMP008,Data Migration,Deploying application updates,2026-12-02,6.3,90
+TS0079,EMP001,Inventory System,Fixing reported bugs,2026-11-30,11.1,100
+TS0080,EMP013,Data Migration,Reviewing code changes,2026-12-05,3.6,90
+TS0081,EMP008,Customer Portal,Deploying application updates,2026-11-30,4.0,140
+TS0082,EMP006,AI Chatbot,Testing application features,2026-12-01,3.6,150
+TS0083,EMP004,Website Redesign,Reviewing code changes,2026-12-04,9.3,120
+TS0084,EMP012,Security Audit,Reviewing code changes,2026-12-02,6.1,130
+TS0085,EMP008,Data Migration,Reviewing code changes,2026-12-04,4.0,90
+TS0086,EMP011,Reporting Dashboard,Team progress meeting,2026-12-03,7.1,0
+TS0087,EMP015,Mobile App,Fixing reported bugs,2026-12-06,1.2,160
+TS0088,EMP006,Customer Portal,Reviewing code changes,2026-12-01,3.6,140
+TS0089,EMP001,Website Redesign,Fixing reported bugs,2026-12-04,9.8,120
+TS0090,EMP007,Inventory System,Fixing reported bugs,2026-12-02,3.4,100
+TS0091,EMP001,Network Upgrade,Designing user interface,2026-12-05,1.6,110
+TS0092,EMP001,Security Audit,Requirements gathering,2026-12-03,8.7,130
+TS0093,EMP008,Security Audit,Requirements gathering,2026-12-01,7.0,130
+TS0094,EMP011,AI Chatbot,Testing application features,2026-12-02,8.8,150
+TS0095,EMP012,Security Audit,Requirements gathering,2026-11-30,2.3,130
+TS0096,EMP009,Inventory System,Writing Python code,2026-12-05,5.1,100
+TS0097,EMP011,Website Redesign,Fixing reported bugs,2026-11-30,16.0,120
+TS0098,EMP015,Website Redesign,Reviewing code changes,2026-12-02,12.0,120
+TS0099,EMP007,Data Migration,Preparing project documentation,2026-12-03,7.6,90
+TS0100,EMP013,Data Migration,Reviewing code changes,2026-12-04,3.2,90
+TS0101,EMP015,Payment Integration,Designing user interface,2026-12-03,9.4,80
+TS0102,EMP001,Security Audit,Deploying application updates,2026-12-04,6.7,130
+TS0103,EMP011,Website Redesign,Designing user interface,2026-12-02,5.4,120
+TS0104,EMP013,Inventory System,Deploying application updates,2026-12-02,6.6,100
+TS0105,EMP015,Reporting Dashboard,Preparing project documentation,2026-12-04,1.2,0
+TS0106,EMP015,AI Chatbot,Database updates,2026-12-03,8.9,150
+TS0107,EMP011,Data Migration,Database updates,2026-12-01,2.6,90
+TS0108,EMP010,Network Upgrade,Testing application features,2026-12-04,6.4,110
+TS0109,EMP014,Inventory System,Writing Python code,2026-12-06,10.4,100
+TS0110,EMP007,AI Chatbot,Preparing project documentation,2026-12-02,1.2,150
+TS0111,EMP003,Inventory System,Team progress meeting,2026-12-01,11.5,100
+TS0112,EMP011,Mobile App,Writing Python code,2026-12-05,4.3,160
+TS0113,EMP012,Data Migration,Reviewing code changes,2026-12-02,4.3,90
+TS0114,EMP001,AI Chatbot,Reviewing code changes,2026-12-02,11.9,150
+TS0115,EMP004,Network Upgrade,Reviewing code changes,2026-12-02,11.3,110
+TS0116,EMP011,AI Chatbot,Fixing reported bugs,2026-12-02,3.6,150
+TS0117,EMP005,Customer Portal,Fixing reported bugs,2026-12-04,7.8,140
+TS0118,EMP001,Reporting Dashboard,Preparing project documentation,2026-12-03,1.0,0
+TS0119,EMP011,Payment Integration,Writing Python code,2026-12-03,10.9,80
+TS0120,EMP004,Inventory System,Team progress meeting,2026-12-06,5.9,100
+TS0121,EMP014,Customer Portal,Fixing reported bugs,2026-12-01,3.8,140
+TS0122,EMP015,Customer Portal,Database updates,2026-11-30,7.0,140
+TS0123,EMP012,Website Redesign,Requirements gathering,2026-12-02,12.5,120
+TS0124,EMP002,Customer Portal,Testing application features,2026-12-04,2.6,140
+TS0125,EMP006,Payment Integration,Writing Python code,2026-12-05,2.9,80
+TS0126,EMP009,Customer Portal,Reviewing code changes,2026-12-06,8.8,140
+TS0127,EMP009,Security Audit,Team progress meeting,2026-12-05,5.9,130
+TS0128,EMP004,Mobile App,Deploying application updates,2026-12-03,5.7,160
+TS0129,EMP013,Inventory System,Team progress meeting,2026-12-06,10.2,100
+TS0130,EMP001,Data Migration,Writing Python code,2026-12-04,2.3,90
+TS0131,EMP003,Payment Integration,Preparing project documentation,2026-12-02,2.3,80
+TS0132,EMP014,Network Upgrade,Team progress meeting,2026-12-01,7.4,110
+TS0133,EMP011,Data Migration,Writing Python code,2026-12-06,6.4,90
+TS0134,EMP009,Network Upgrade,Fixing reported bugs,2026-12-05,3.5,110
+TS0135,EMP008,Network Upgrade,Writing Python code,2026-12-05,2.3,110
+TS0136,EMP010,Security Audit,Testing application features,2026-12-04,3.7,130
+TS0137,EMP012,Data Migration,Designing user interface,2026-12-02,11.7,90
+TS0138,EMP009,Security Audit,Database updates,2026-12-06,2.4,130
+TS0139,EMP005,Customer Portal,Preparing project documentation,2026-11-30,8.7,140
+TS0140,EMP011,Customer Portal,Designing user interface,2026-12-01,4.5,140
+TS0141,EMP010,Data Migration,Testing application features,2026-12-02,11.6,90
+TS0142,EMP002,Reporting Dashboard,Testing application features,2026-11-30,4.4,0
+TS0143,EMP009,Security Audit,Writing Python code,2026-12-06,7.8,130
+TS0144,EMP009,Inventory System,Designing user interface,2026-12-01,6.8,100
+TS0145,EMP011,AI Chatbot,Writing Python code,2026-12-06,1.9,150
+TS0146,EMP013,Payment Integration,Writing Python code,2026-12-01,10.7,80
+TS0147,EMP010,Reporting Dashboard,Fixing reported bugs,2026-12-02,10.5,0
+TS0148,EMP014,Mobile App,Writing Python code,2026-12-04,5.7,160
+TS0149,EMP010,Security Audit,Reviewing code changes,2026-12-03,4.2,130
+TS0150,EMP010,Network Upgrade,Writing Python code,2026-12-04,9.2,110
+TS0151,EMP015,Data Migration,Testing application features,2026-12-01,1.4,90
+TS0152,EMP009,Inventory System,Deploying application updates,2026-11-30,5.1,100
+TS0153,EMP015,Reporting Dashboard,Designing user interface,2026-11-30,2.0,0
+TS0154,EMP014,Inventory System,Database updates,2026-12-02,6.2,100
+TS0155,EMP002,Data Migration,Team progress meeting,2026-12-01,11.9,90
+TS0156,EMP004,AI Chatbot,Fixing reported bugs,2026-12-06,11.5,150
+TS0157,EMP010,Mobile App,Reviewing code changes,2026-12-05,9.0,160
+TS0158,EMP006,Payment Integration,Database updates,2026-12-03,1.2,80
+TS0159,EMP001,Website Redesign,Reviewing code changes,2026-12-01,5.7,120
+TS0160,EMP009,Mobile App,Reviewing code changes,2026-12-02,1.2,160
+TS0161,EMP008,Inventory System,Deploying application updates,2026-12-01,2.2,100
+TS0162,EMP012,Payment Integration,Database updates,2026-12-06,5.3,80
+TS0163,EMP010,Data Migration,Writing Python code,2026-12-06,4.1,90
+TS0164,EMP014,Website Redesign,Fixing reported bugs,2026-12-03,3.5,120
+TS0165,EMP003,Website Redesign,Requirements gathering,2026-12-06,1.2,120
+TS0166,EMP013,Security Audit,Database updates,2026-12-03,8.0,130
+TS0167,EMP010,Reporting Dashboard,Writing Python code,2026-12-04,5.7,0
+TS0168,EMP002,Security Audit,Preparing project documentation,2026-12-06,3.8,130
+TS0169,EMP008,Security Audit,Team progress meeting,2026-12-06,6.6,130
+TS0170,EMP007,Website Redesign,Designing user interface,2026-11-30,4.3,120
+TS0171,EMP007,AI Chatbot,Writing Python code,2026-12-04,6.4,150
+TS0172,EMP002,Mobile App,Designing user interface,2026-11-30,1.0,160
+TS0173,EMP015,Network Upgrade,Database updates,2026-12-05,13.6,110
+TS0174,EMP010,Reporting Dashboard,Fixing reported bugs,2026-12-02,6.2,0
+TS0175,EMP011,Reporting Dashboard,Fixing reported bugs,2026-12-05,2.2,0
+TS0176,EMP013,Inventory System,Testing application features,2026-11-30,10.7,100
+TS0177,EMP012,Customer Portal,Testing application features,2026-12-03,11.6,140
+TS0178,EMP007,Security Audit,Fixing reported bugs,2026-12-04,6.9,130
+TS0179,EMP002,Inventory System,Fixing reported bugs,2026-12-01,6.8,100
+TS0180,EMP010,Network Upgrade,Writing Python code,2026-12-05,10.9,110
+TS0181,EMP015,Inventory System,Deploying application updates,2026-12-05,1.4,100
+TS0182,EMP013,Data Migration,Testing application features,2026-12-04,2.3,90
+TS0183,EMP006,Customer Portal,Deploying application updates,2026-12-06,1.3,140
+TS0184,EMP012,Payment Integration,Designing user interface,2026-12-02,11.8,80
+TS0185,EMP004,Data Migration,Team progress meeting,2026-12-03,10.0,90
+TS0186,EMP013,Inventory System,Testing application features,2026-12-02,6.7,100
+TS0187,EMP012,Reporting Dashboard,Preparing project documentation,2026-12-04,9.5,0
+TS0188,EMP015,Website Redesign,Designing user interface,2026-12-05,5.3,120
+TS0189,EMP005,Network Upgrade,Team progress meeting,2026-12-05,13.0,110
+TS0190,EMP014,Data Migration,Deploying application updates,2026-12-01,1.9,90
+TS0191,EMP001,Reporting Dashboard,Requirements gathering,2026-12-05,1.2,0
+TS0192,EMP006,Customer Portal,Team progress meeting,2026-12-03,7.1,140
+TS0193,EMP011,Payment Integration,Reviewing code changes,2026-12-06,4.8,80
+TS0194,EMP001,Data Migration,Writing Python code,2026-12-02,5.0,90
+TS0195,EMP007,Payment Integration,Preparing project documentation,2026-12-01,2.3,80
+TS0196,EMP006,Network Upgrade,Writing Python code,2026-12-06,10.3,110
+TS0197,EMP015,Security Audit,Writing Python code,2026-12-01,3.6,130
+TS0198,EMP006,Data Migration,Deploying application updates,2026-12-02,2.3,90
+TS0199,EMP011,Data Migration,Designing user interface,2026-12-06,7.2,90
+TS0200,EMP006,Mobile App,Requirements gathering,2026-12-03,6.8,160
